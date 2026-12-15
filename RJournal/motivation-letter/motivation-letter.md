@@ -15,36 +15,13 @@ The R Journal
 Dear Dr. Tanaka,
 \bigskip
 
-Thank you for the opportunity to revise our manuscript entitled "DrivePlotR: 
+Thank you for the opportunity to publish our manuscript entitled "DrivePlotR: 
 Shareable Linked Plot Maps for Multivariate High-Resolution Spatio-Temporal 
-Data" (RJournal 2026-79) for consideration for publication in the R 
-Journal. We appreciate the valuable feedback we received from you and the 
-reviewers.
+Data" (RJournal 2026-79). We checked the formatting of our article, as you 
+requested.
 
-We carefully examined all comments and revised our manuscript and package to 
-address the concerns mentioned. A summary of the key modifications is given 
-below:
-
-* We updated `DrivePlotR`'s default tile provider for the maps and added the
-`tileprovider` argument to the `driveplot` and `driveplot_map` functions to 
-prevent the problems the reviewers experienced with the map tiles not 
-rendering properly.
-
-* We improved `DrivePlotR`'s support for visualizing multiple vehicle 
-trajectories by adding the `group` argument to the main functions. We added an 
-example with multiple vehicle trajectories to the manuscript in Section 4.4 
-(Comparison of driving behaviors).
-
-* We explained why data format requirements mean that `DrivePlotR` cannot accept 
-`LINESTRING` data.
-
-We include a complete point-by-point response to all comments in the 
-accompanying document. Our edits in response to these insightful comments have 
-further improved the manuscript and package. `DrivePlotR` version 0.2.0 is now 
-available on CRAN.
-
-Thank you for your time and consideration of our work. We look forward to 
-hearing from you soon.
+We look forward to hearing from you as our manuscript continues through the
+publication process.
   
 
 \bigskip
